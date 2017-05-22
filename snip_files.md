@@ -8,3 +8,14 @@ abbr ```bash ```
 	\`\`\`
 
 ```
+
+
+* `textile.snip`
+
+```
+snippet pre
+abbr <pre>...</pre>
+	<pre>
+	${0}
+	</pre>
+```
