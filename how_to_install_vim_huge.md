@@ -109,6 +109,21 @@ $ git clone https://github.com/brafales/vim-desert256.git
 ```
 
 
+vim軽量版をアンインストール
+
+
+```bash
+sudo yum remove vi
+```
+
+エイリアスを設定
+
+
+```bash
+alias vi="vim"
+```
+
+
 以上
 
 
