@@ -2,6 +2,8 @@
 viコマンドはvimのエイリアス
 
 
+下記コマンドで確認できる
+
 ```bash
 $ vi --version
 
@@ -15,6 +17,8 @@ Small version without GUI.  Features included (+) or not (-):
 
 
 機能最小版がインストールされていた
+
+
 機能強化版をインストール
 
 
@@ -109,14 +113,10 @@ $ git clone https://github.com/brafales/vim-desert256.git
 ```
 
 
-vim軽量版をアンインストール
+vim軽量版をアンインストールしてしまうと、依存関係によりsudoもアンインストールされてしまう
 
 
-```bash
-sudo yum remove vi
-```
-
-エイリアスを設定
+しかたがないのでエイリアスを設定する
 
 
 ```bash
