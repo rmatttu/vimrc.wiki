@@ -7,6 +7,16 @@ abbr ```bash ```
 	${0}
 	\`\`\`
 
+snippet `
+abbr ``` ～ ```
+	\``\`
+	${0}
+	\`\`\`
+
+snippet date_jpn
+abbr yyyy/MM/dd(ddd)
+	`strftime("%Y/%m/%d/(%a)")`${0}
+
 ```
 
 
