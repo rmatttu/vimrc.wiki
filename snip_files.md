@@ -27,7 +27,15 @@ options word
 ```
 snippet pre
 abbr <pre>...</pre>
+options head
 	<pre>
-	${0}
+	${1}
 	</pre>
+
+snippet cpp
+abbr <pre><code class="cpp">...</code></pre>
+options head
+	<pre><code class="cpp">
+	${1}
+	</code></pre>
 ```
