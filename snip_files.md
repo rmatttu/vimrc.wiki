@@ -2,21 +2,23 @@
 
 ```
 snippet bash
-abbr ```bash ```
-	\``\`bash
-	${0}
+abbr bash code block
+options head
+	\`\`\`bash
+	${1}
 	\`\`\`
 
-snippet `
-abbr ``` ～ ```
-	\``\`
-	${0}
+snippet ``
+abbr block
+options head
+	\`\`\`
+	${1}
 	\`\`\`
 
 snippet date_jpn
 abbr yyyy/MM/dd(ddd)
-	`strftime("%Y/%m/%d/(%a)")`${0}
-
+options word
+	`strftime("%Y/%m/%d (%a)")`${1}
 ```
 
 
