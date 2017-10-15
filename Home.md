@@ -17,3 +17,5 @@ Welcome to the vimrc wiki!
 
 * [[snip_files]]
 
+* [[memo]]
+
