@@ -1,41 +1,12 @@
-* `markdown.snip`
-
+* `qfix_memo.snip`
 ```
-snippet bash
-abbr bash code block
-options head
-	\`\`\`bash
-	${1}
-	\`\`\`
-
-snippet ``
-abbr block
-options head
-	\`\`\`
-	${1}
-	\`\`\`
-
-snippet date_jpn
-abbr yyyy/MM/dd(ddd)
+snippet markdown
+abbr filetype markdown
 options word
-	`strftime("%Y/%m/%d (%a)")`${1}
-```
+	<!-- vim: set filetype=markdown: -->
 
-
-* `textile.snip`
-
-```
-snippet pre
-abbr <pre>...</pre>
-options head
-	<pre>
-	${1}
-	</pre>
-
-snippet cpp
-abbr <pre><code class="cpp">...</code></pre>
-options head
-	<pre><code class="cpp">
-	${1}
-	</code></pre>
+snippet textile
+abbr filetype textile
+options word
+	<!-- vim: set filetype=textile: -->
 ```
