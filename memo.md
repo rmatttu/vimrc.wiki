@@ -29,3 +29,20 @@ apt-get update
 apt-get -y install vim-gtk
 ```
 
+
+## backup settings
+
+
+```vim
+" .swapファイル
+" set noswapfile
+set directory=~/.vim/tmp
+
+" バックアップファイル
+set backupdir=~/.vim/tmp
+" set nowritebackup
+" set nobackup
+
+" undo ファイルを作成しない
+set noundofile
+```
