@@ -11,6 +11,9 @@ Welcome to the vimrc wiki!
 
 * [[Install for windows]]
 
+* [[Install for Mac]]
+
+
 ## テンプレートファイル等
 
 * [[my_pdv_templates]]
