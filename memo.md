@@ -22,14 +22,6 @@ pause
 ```
 
 
-## installation for ubuntu
-
-```bash
-apt-get update
-apt-get -y install vim-gtk
-```
-
-
 ## backup settings
 
 
