@@ -38,3 +38,14 @@ set backupdir=~/.vim/tmp
 " undo ファイルを作成しない
 set noundofile
 ```
+
+
+## sk1418/HowMuch
+
+```
+" ---------------------------------------------------------------------------
+" sk1418/HowMuch
+"
+" nnoremap <Leader>? <S-v><Space>?=<Esc><Esc>
+" nnoremap <Leader>a <S-v><Leader>
+```
